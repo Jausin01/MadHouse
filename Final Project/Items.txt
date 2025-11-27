@@ -1,0 +1,24 @@
+Exorcists Blade,The knife you received when you entered the group as reliable as ever...,1,10,0,1,0,0
+Five Seven,The gun all new recruits receive when they start it is a pretty good gun,2,12,0,1,0,1
+Bandages,Common bandages that recovers 12 health points,3,12,7,1,0,0
+Antidepressants,pills that calms the mind and recovers your sanity by 20,4,20,15,1,0,0
+Handgun Bullets,Bullets for Handguns the best thing to feed your gun!,10,0,15,1,0,1
+Paranormal Grenade,A grenade that does damage to paranormal beings,8,30,20,1,0,0,0
+Rusty Knife,An old and corroded blade. Not very strong still better than nothing,1,5,10,1,0,0
+Butcher's Cleaver,Heavy blade used for meat. Deals high damage,1,15,50,1,0,0
+Spectral Dagger,A dagger that cuts through soul as well as flesh and ignores some enemy defense,1,17,75,1,0,0
+Magnum,A special gun that is known for its explosive power,2,45,80,1,0,2
+Tactical Shotgun,Devastating at close range. Uses heavy shells,2,35,180,1,0,3
+Magnum Bullets,Bullets for Magnums,10,0,40,1,0,2
+Shotgun Bullets,Bullets for shotguns,10,0,25,1,0,3
+Medkit,A really good medkit that contains materials to heal 50 health points,3,50,25,1,0,0
+Adrenaline Shot,Enough adrenaline and your brain won't think about bad things! Works well for 40 Sanity points,4,40,35,1,0,0
+Music Box,A box that plays a calming music and increases your sanity by 50 points,4,50,40,1,0,0
+Crucifix,A crucifix that seems to have special proprieties against soul damage,7,4,50,1,0,0
+Good lucking suit,A good suit that also protects your body against attacks!,6,5,40,1,0,0
+Big Bomb,A extra big bomb that causes big damage to your enemies!,8,50,30,1,0,0
+Antique Sigyls,Small pendants that seems to protect against evil spirits,7,6,70,1,0,0
+Mist Remover,A gem that seems to be able to let you enter in the boss room,5,0,150,0,0,0
+Tranquilizer,A single tranquilizer shot will make your sanity go Max,4,100,60,1,0,0
+Sniper Rifle,A heavy rifle that will cause extreme damage if connects the shot,2,20,60,1,0,4
+Sniper Bullets,Bullets for the Sniper Rifle,10,0,30,1,0,4

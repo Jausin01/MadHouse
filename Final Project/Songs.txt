@@ -1,0 +1,20 @@
+MENU
+Songs\Entering the Darkness.wav
+FIGHT
+Songs\HoHM_BGM22_First_Cry.wav
+HDEATH
+Songs\SorrowSongs\Without You, I'm Alone...wav
+SDEATH
+Songs\SorrowSongs\Despair (Looped).wav
+BEFENTER
+Songs\HoHM_BGM02_Three_Years_Ago.wav
+STORE
+Songs\StoreMusic.wav
+EXPLORATION
+Songs\HoHM_BGM13_End.wav
+BEFFINALFIGHT
+Songs\HoHM_BGM18_Finale.wav
+FINALFIGHT
+Songs\Battle - War and Conquest.wav
+ENDGAME
+Songs\Until We Meet Again....wav
